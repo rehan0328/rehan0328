@@ -1,12 +1,12 @@
 # Hi, I'm Md Rehan Fazal 👋
 
-### CSE Undergraduate | Java & Python | DSA & Problem Solving | AI/ML
+### CSE Undergraduate | Java & Python | DSA & Problem Solving |
 
 Welcome to my GitHub! 🚀
 
 I'm a 2nd-year Computer Science & Engineering undergraduate at
 IIIT Bhubaneswar, passionate about software development, problem
-solving, and Artificial Intelligence / Machine Learning.
+solving.
 
 I enjoy understanding how things work under the hood, solving
 algorithmic problems, and building practical solutions for
