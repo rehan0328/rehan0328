@@ -79,20 +79,6 @@ and Artificial Intelligence.
 
 ---
 
-## 🚀 Projects
-
-## 🚀 Featured Project
-
-### 🏥 Asireh Medical Centre
-
-A practical software project built using Object-Oriented Programming
-principles to address a real-world problem in the medical domain.
-
-
-> 🚧 Project documentation is being improved — more details coming soon.
-
----
-
 ## 🎯 What I'm Working Towards
 
 My long-term direction is in **Software Development and
