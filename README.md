@@ -14,19 +14,18 @@ real-world scenarios.
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🎓 2nd-year B.Tech CSE student at **IIIT Bhubaneswar**
-- 🔄 Transitioned from **ECE → CSE** through a merit-based internal selection
-- 💻 Primary programming languages: **Java & Python**
-- 🧠 Strong interest in **Data Structures, Algorithms & Problem Solving**
-- 🤖 Exploring **Artificial Intelligence & Machine Learning**
-- 🏗️ Learning **Low-Level Design (LLD), System Design & OOP**
-- 🌱 Currently strengthening my Python ecosystem and exploring libraries
+-   B.Tech CSE student at **IIIT Bhubaneswar**
+-  Primary programming languages: **Java & Python**
+-  Strong interest in **Data Structures, Algorithms & Problem Solving**
+-  Exploring **Artificial Intelligence & Machine Learning**
+-  Learning **Low-Level Design (LLD), System Design & OOP**
+-  Currently strengthening my Python ecosystem and exploring libraries
   such as **NumPy and Pandas**
-- 🤝 Interested in building practical solutions and collaborating on
+-  Interested in building practical solutions and collaborating on
   meaningful projects
-- ⚡ I enjoy exploring optimization techniques and applying them to
+-  I enjoy exploring optimization techniques and applying them to
   real-world problems
 
 ---
@@ -59,26 +58,6 @@ real-world scenarios.
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-
----
-
-## 🧠 Data Structures & Algorithms
-
-I have a strong interest in algorithmic problem solving and
-continuously work on strengthening my DSA fundamentals.
-
-### Topics I work with
-
-- Arrays & Strings
-- Recursion
-- Hashing / Hash-based Data Structures
-- Sorting & Searching
-- Stacks & Queues
-- Linked Lists
-- Trees
-- Heaps
-- Graphs
-- Algorithm Design & Optimization
 
 ---
 
